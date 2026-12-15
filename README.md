@@ -1,3 +1,4 @@
+[![Actions Status](https://github.com/karupanerura/InstantLoader/actions/workflows/test.yml/badge.svg)](https://github.com/karupanerura/InstantLoader/actions)
 # NAME
 
 InstantLoader - It's new $module
